@@ -1,0 +1,1 @@
+This release retains component-specific upstream licenses. See THIRD_PARTY.md and datasets/DATA_SOURCES.md. No single repository-wide license is asserted for third-party code, datasets, or author-specific additions.

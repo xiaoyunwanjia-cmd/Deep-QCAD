@@ -1,0 +1,37 @@
+[
+  {
+    "dataset": "SWAT",
+    "file": "SWAT_train.npy",
+    "upstream_file": "SWAT_upstream/swat_train2.csv",
+    "dtype": "float32",
+    "order": "F",
+    "shape": [
+      495000,
+      51
+    ],
+    "exact_hash_match": true
+  },
+  {
+    "dataset": "SWAT",
+    "file": "SWAT_test.npy",
+    "upstream_file": "SWAT_upstream/swat2.csv",
+    "dtype": "float32",
+    "order": "F",
+    "shape": [
+      449919,
+      51
+    ],
+    "exact_hash_match": true
+  },
+  {
+    "dataset": "SWAT",
+    "file": "SWAT_test_label.npy",
+    "upstream_file": "SWAT_upstream/swat2.csv",
+    "dtype": "int64",
+    "order": "C",
+    "shape": [
+      449919
+    ],
+    "exact_hash_match": true
+  }
+]

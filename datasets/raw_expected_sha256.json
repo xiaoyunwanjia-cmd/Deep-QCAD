@@ -1,0 +1,16 @@
+{
+  "datasets/raw/GENESIS/source_metadata.json": "a2461a38fd08e74ba175f1a10f648e2adf20985437ca2b39077ba9900ab440f8",
+  "datasets/raw/GENESIS/file_listing.json": "e1e36134619c82272b8e8d16d93031f9787297fd5a717b21733d596a2844d772",
+  "datasets/raw/GENESIS/original.zip": "14f4a5307ad4efd7759b052e5f6cbb93504a65148fc17b4a0087b8ef730c00c4",
+  "datasets/raw/GENESIS/Genesis_StateMachineLabel.csv": "124d2bc785bf868a3f979793a3548ab6e4dc440ebeda238ad7f6ea1b41ca2f27",
+  "datasets/raw/GENESIS/Genesis_lineardrive.csv": "416e02c7c154448798880dbd868b548bdec99e55632c640fe1df8c225f9b14f9",
+  "datasets/raw/GENESIS/Genesis_AnomalyLabels.csv": "a442835b5ea9fe36a00ea3e4d72d240c890f4bad8fa927e17617b7da59b879a1",
+  "datasets/raw/GENESIS/Genesis_pressure.csv": "e19e34d98acf597b071fdd3d07eca073fc20a62a5dd5d2973daae4595e167301",
+  "datasets/raw/GENESIS/Genesis_normal.csv": "b88b62c551bb3ca827303a39902a5b025feb95cbd1aaede61f225b3802f83865",
+  "datasets/raw/BATADAL/readiness.json": "0b6307ff61e4adb6c201813b48cb90e20d6258450d13475c6920d9b78018dfee",
+  "datasets/raw/BATADAL/BATADAL_dataset03.csv": "8ca6cb851242254d2605b5a53ba3ba5009e2213a545d65396615f1ce0b426e1b",
+  "datasets/raw/BATADAL/BATADAL_dataset04.csv": "4746beab2cfcdb5e68c7fa197a7522aecb70189d61dcc3eb1f870d2ce387068b",
+  "datasets/raw/BATADAL/file_integrity.csv": "42e9af573a0e43fbb921c8b2d33d4c9f79c1c93ff0f1e78d1fb891c6dc713121",
+  "datasets/raw/BATADAL/Attacks_TestDataset.png": "63bd213694c034504ef9439f87e7c04f3bf1ec571d0fc0c80aa9f477859428ef",
+  "datasets/raw/BATADAL/BATADAL_test_dataset.csv": "184dfc1581df52193b2acb79164f7ce094f2bb00b1bc2e3c2e70050095065fa5"
+}
