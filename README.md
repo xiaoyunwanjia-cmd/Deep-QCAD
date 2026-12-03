@@ -2,7 +2,11 @@
 
 Reproduction materials for **Deep-QCAD: A Lightweight Multivariate Time Series Anomaly Detection Method Based on Dynamic Quantile Intervals and Top-k Aggregation**.
 
-This release contains Deep-QCAD and 13 comparison methods, the six final datasets (provided as separate data attachments), archived configurations for seeds **2021, 2022, 2023**, per-seed results, ablation and aggregation-ratio experiments, and scripts to rebuild the numerical tables.
+The complete experimental code is available in the [v1.0 release](https://github.com/xiaoyunwanjia-cmd/Deep-QCAD/releases/tag/v1.0). Download and extract `Deep-QCAD_GitHub.zip`, then run the commands below from the extracted `Deep-QCAD` directory. The repository homepage contains documentation; the full implementation is provided in the release attachment.
+
+The code package includes Deep-QCAD and 13 comparison methods, archived configurations for seeds **2021, 2022, 2023**, per-seed results, ablation and aggregation-ratio experiments, and scripts to rebuild the numerical tables. Download sources and preparation instructions for the six datasets are provided in [datasets/DATA_SOURCES.md](datasets/DATA_SOURCES.md).
+
+For the DualLMAD baseline, download `Deep-QCAD_GPT2.zip` from the same release and extract it into the `Deep-QCAD` directory, preserving the `pretrained/gpt2` folder structure.
 
 ## Layout
 
@@ -33,7 +37,7 @@ A CUDA GPU is required by the archived new-dataset runtime. DualLMAD additionall
 
 ## Data
 
-Extract each data attachment in the repository root, preserving `datasets/legacy`, `datasets/raw`, and `datasets/processed`. See [datasets/DATA_SOURCES.md](datasets/DATA_SOURCES.md) for upstream sources, exact versions, splits and reuse terms. Large data and weights are excluded from Git tracking.
+Obtain the datasets from the sources listed in [datasets/DATA_SOURCES.md](datasets/DATA_SOURCES.md), following the specified versions, file names, and preprocessing instructions. Place the files in the corresponding directories under `datasets/legacy`, `datasets/raw`, and `datasets/processed` as described there. Dataset files are not included in the public release attachments.
 
 ```bash
 python scripts/verify_data.py
